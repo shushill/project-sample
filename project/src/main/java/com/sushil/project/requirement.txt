@@ -1,0 +1,21 @@
+Design Rest APIs for a Library Management System:
+
+1) The system should manage books, which have a title, author, ISBN, and publication date. (done)
+2) Each book can be assigned to a category (e.g., Fiction, Non-Fiction, Science, etc.). (done)
+3) The system should allow users to: (first 3)
+
+Add a new book to the system. (done)
+Retrieve a list of all books. (done)
+Retrieve a list of books by a specific author. (done)
+Retrieve a list of books in a specific category.
+Update the details of a book.
+Delete a book from the system.
+Implement validation to ensure that the ISBN is unique for each book.
+
+4) Extend the Library Management System to include a book recommendation feature.
+5) Implement a recommendation algorithm that suggests books based on the user's reading history or preferences.
+6) The system should allow users to:
+
+Get personalized book recommendations based on their reading history.
+Mark a book as read or add it to their reading list.
+Get a list of recommended books for a specific user.
